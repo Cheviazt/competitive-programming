@@ -1,20 +1,18 @@
 #include <bits/stdc++.h>
+#define ll long long
 
 using namespace std;
 
 int main () {
 
-    int k,n,w, ans=0;
-    cin >> k >> n >> w;
-    
-    for (int i = 1; i <= w; i++) {
-        ans += k*i;
+    ll k,n,w;cin>>k>>n>>w;
+
+    ll tot=k;
+    for (int i=2;i<=w;i++) {
+        tot+=i*k; 
     }
 
-    if (ans > n) {
-        cout << ans-n << endl;
-    } else {
-        cout << "0" << endl;
-    }
+    if(n>=tot)cout<<0<<endl;
+    else cout<<abs(n-tot)<<endl;
 
 }
