@@ -22,7 +22,7 @@ void solve(){
         return;
     }
 
-    int cnt=0, temp=x+1, ans=0, xc=x;
+    int temp=x+1, ans=0, xc=x;
     while(true){
         if(!inside(xc,temp,y)){
             ans+=abs(xc-temp);
@@ -30,7 +30,6 @@ void solve(){
             ans+=abs(xc-y);
             break;
         }
-        cnt++;
         xc = temp;
         temp = x - 2*(temp-x);
     }
